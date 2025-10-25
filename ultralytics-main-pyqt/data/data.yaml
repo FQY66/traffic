@@ -1,0 +1,31 @@
+
+path : C:\D\Code\pycharm_project\traffic\dataset
+train: images\train
+val: images\val
+test: images\test
+
+nc: 3
+names:  ['warning','prohibitory','mandatory']
+
+
+#train6: E:\dataset\dog_cat_dataset\images\train6
+#val: E:\dataset\dog_cat_dataset\images\val
+#test: E:\dataset\dog_cat_dataset\images\test
+#
+#
+#nc: 2
+#names:  ['cat','dog']
+
+
+
+
+
+
+
+
+
+
+
+
+
+
